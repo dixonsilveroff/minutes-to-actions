@@ -1,5 +1,4 @@
 import React from 'react';
-import type { Task } from '../types/task';
 import styles from './TaskInput.module.css';
 
 interface TaskInputProps {
